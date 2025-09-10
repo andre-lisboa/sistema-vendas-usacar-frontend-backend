@@ -1,0 +1,30 @@
+       .nav-tabs {
+           --bs-nav-tabs-border-width: 0px !important;
+        }
+        .nav-tabs .nav-link {
+            color: #fff;
+            background-color: #343a40;
+            border: 1px solid #495057;
+        }
+        .nav-tabs .nav-link.active {
+            color: #000;
+            background-color: #f8f9fa;
+            border-color: #495057;
+        }
+        .table-responsive {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .disabled-tab {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        .bg-secondary {
+            background-color: #6c757d !important;
+        }
+        button.btn.btn-secondary{
+         background-color: orangered;
+        }
+
+
+
